@@ -1,5 +1,11 @@
-        TM1650(unsigned int aNumDigits = 4);
-        
+#  Constructor
+    TM1650(unsigned int aNumDigits = 4);
+##  Parameters: 
+Number of digits on the physical device.
+Default: 4
+## Usage:
+Creates an object to control the behavior of physical JCY device.
+
 	void	init();
 	void	clear();
 	void	displayOn();
