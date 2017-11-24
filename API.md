@@ -45,13 +45,21 @@ Default: n/a
 	int 	displayRunning(char *aString);
 ### Usage:
 Displays the initial contents of string variable _aString_ on the 7 segment display before initiating shifting of the text the the left. Only the leading characters up to the max number of characters are displayed initially.  
-Call to _displayRunning()_ method should be followed by repetitive calls of _displayRunningShift()_ method until the entire string has beed dispalyed. 
+Call to _displayRunning()_ method should be followed by repetitive calls of _displayRunningShift()_ method until the entire string has been displayed. 
 ###  Parameters: 
 aString - A string variable containing desired text to be displayed.  
 Default: n/a  
 Returns: integer number of positions left to be displayed.  
 
 	int 	displayRunningShift();
+### Usage:
+Shifts a string initially displayed by _displayRunning()_ method one position to the left.  
+Call _displayRunningShift()_ method until the entire string has been displayed. 
+###  Parameters: 
+n/a   
+Default: n/a  
+Returns: integer number of positions left to be displayed.  
+
 	void	setBrightness(unsigned int aValue = TM1650_MAX_BRIGHT);
 	void	setBrightnessGradually(unsigned int aValue = TM1650_MAX_BRIGHT);
 	inline unsigned int getBrightness() { return iBrightness; };
