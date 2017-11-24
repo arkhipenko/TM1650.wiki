@@ -60,7 +60,7 @@ Call _displayRunningShift()_ method until the entire string has been displayed.
 n/a   
 Default: n/a  
 Returns: integer number of positions left to be displayed.  
-###  Example:
+###  [Example](https://github.com/arkhipenko/apis/blob/master/apis.ino#L1531):
     snprintf( line, 54, "date %04d-%02d-%02d %02d%02d", year(tnow), month(tnow), day(tnow), hour(tnow), minute(tnow) );
     line[17] |= 0b10000000;  //dot
     panel.displayRunning(line); delay(RUNNING_DISPLAY_START_DELAY);
