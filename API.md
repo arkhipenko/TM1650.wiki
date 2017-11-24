@@ -36,15 +36,16 @@ Default: n/a
 
 	void	displayString(char *aString);
 ### Usage:
-Displays the contents of string variable _aString_ on the 7 segment display. Only the leading characters up to the max number of characters are displayed.  
-**NOTE:** Some characters are impossible to properly display using 7 segments (e.g. "W"). Those characters are not displayed at all (black space).
+Displays the contents of a character array _aString_ on the 7 segment display. Only the leading characters up to the max number of characters are displayed.  
+**NOTE:** Some characters are impossible to properly display using 7 segments (e.g. "W"). Those characters are not displayed at all (black space).  
+**NOTE:** If you would like to display a dot next to a specific character, that character code needs to be OR-ed with 0x80 (0b10000000).
 ###  Parameters: 
 aString - A string variable containing desired text to be displayed.  
 Default: n/a  
 
 	int 	displayRunning(char *aString);
 ### Usage:
-Displays the initial contents of string variable _aString_ on the 7 segment display before initiating shifting of the text the the left. Only the leading characters up to the max number of characters are displayed initially.  
+Displays the initial contents of a character array _aString_ on the 7 segment display before initiating shifting of the text the the left. Only the leading characters up to the max number of characters are displayed initially.  
 Call to _displayRunning()_ method should be followed by repetitive calls of _displayRunningShift()_ method until the entire string has been displayed. 
 ###  Parameters: 
 aString - A string variable containing desired text to be displayed.  
@@ -66,11 +67,27 @@ Returns: integer number of positions left to be displayed.
     while (panel.displayRunningShift()) delay(RUNNING_DISPLAY_DELAY);
     delay(2000);  
 
+##  Brightness control
 	void	setBrightness(unsigned int aValue = TM1650_MAX_BRIGHT);
 	void	setBrightnessGradually(unsigned int aValue = TM1650_MAX_BRIGHT);
-	inline unsigned int getBrightness() { return iBrightness; };
+### Usage:
+Sets brightness of the entire panel either immediately or gradually (over a period of ~1/2 second).
+###  Parameters: 
+aValue - Brightness intensity  
+Default: TM1650_MAX_BRIGHT  
+Min: TM1650_MIN_BRIGHT  
+Max: TM1650_MAX_BRIGHT  
+Returns: integer number of positions left to be displayed.  
 
-	void	controlPosition(unsigned int aPos, byte aValue);
+	inline unsigned int getBrightness() { return iBrightness; };
+### Usage:
+Return current panel brightness.
+###  Parameters: 
+n/a  
+Default: n/a    
+Returns: integer current panel brightness.    	
+
+void	controlPosition(unsigned int aPos, byte aValue);
 	void	setPosition(unsigned int aPos, byte aValue);
 	void	setDot(unsigned int aPos, bool aState);
 	byte	getPosition(unsigned int aPos) { return iBuffer[aPos]; };
