@@ -24,19 +24,22 @@ Turns the 7 segment display **on** and **off** respectively.
 ###  Parameters: 
 None  
 Default: n/a  
+
 	void	displayState(bool aState);
 ### Usage:
 Turns the 7 segment display **on** and **off** depending on the value of _aState_ variable. On if TRUE, and off if FALSE. 
 ###  Parameters: 
 aState - state of the 7 segment display  
-Default: n/a
+Default: n/a  
+
 	void	displayString(char *aString);
 ### Usage:
 Displays the contents of string variable _aString_ on the 7 segment display. Only the leading characters up to the max number of characters are displayed.  
 **NOTE:** Some characters are impossible to properly display using 7 segments (e.g. "W"). Those characters are not displayed at all (black space).
 ###  Parameters: 
 aString - A string variable containing desired text to be displayed.  
-Default: n/a
+Default: n/a  
+
 	int 	displayRunning(char *aString);
 	int 	displayRunningShift();
 	void	setBrightness(unsigned int aValue = TM1650_MAX_BRIGHT);
