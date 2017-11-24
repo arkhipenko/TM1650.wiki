@@ -3,18 +3,18 @@
 ### Usage:
 Creates an object to control the behavior of physical JCY device.
 ###  Parameters: 
-Number of digits on the physical device.
-Default: 4
+Number of digits on the physical device.  
+Default: 4  
 
 ##  Initialization methods
 	void	init();
 	void	clear();
 ### Usage:
-Init initializes the TM1650 objects to the state right after construction.
+Init initializes the TM1650 objects to the state right after construction.  
 Clear clears the screen of TM1650 device.
 ###  Parameters: 
-None
-Default: n/a
+None  
+Default: n/a  
 
 	void	displayOn();
 	void	displayOff();
