@@ -19,7 +19,6 @@ Clear clears the screen of TM1650 device.
 Default: n/a  
 
 ##  Display control methods
-***
     void	displayOn();
     void	displayOff();
 ### Usage:
@@ -52,7 +51,7 @@ Call to _displayRunning()_ method should be followed by repetitive calls of _dis
 * aString - A string variable containing desired text to be displayed.  
 Default: n/a  
 Returns: integer number of positions left to be displayed.  
-
+***
     int 	displayRunningShift();
 ### Usage:
 Shifts a string initially displayed by _displayRunning()_ method one position to the left.  
@@ -79,8 +78,8 @@ Default: TM1650_MAX_BRIGHT
 Min: TM1650_MIN_BRIGHT  
 Max: TM1650_MAX_BRIGHT  
 Returns: integer number of positions left to be displayed.  
-
-     inline unsigned int getBrightness() { return iBrightness; };
+***
+    inline unsigned int getBrightness() { return iBrightness; };
 ### Usage:
 Return current panel brightness.
 ###  Parameters: 
@@ -96,7 +95,7 @@ Directly write to the CONTROL register of the digital position.
 * aPos = position to set the control register for
 * aValue = value to write to the position
 Default: n/a    
-
+***
     void	setPosition(unsigned int aPos, byte aValue);
 ### Usage:
 Directly write to the digit register of the digital position.
@@ -104,7 +103,7 @@ Directly write to the digit register of the digital position.
 * aPos = position to set the control register for
 * aValue = value to write to the position
 Default: n/a    
-
+***
     void	setDot(unsigned int aPos, bool aState);
 ### Usage:
 Directly set/clear a 'dot' next to a specific position.
@@ -112,7 +111,7 @@ Directly set/clear a 'dot' next to a specific position.
 * aPos = position to set the control register for
 * aValue = value to write to the position
 Default: n/a   
-
+***
     byte	getPosition(unsigned int aPos);
 ### Usage:
 Returns digit currently displayed at a specific digital position.
@@ -120,5 +119,5 @@ Returns digit currently displayed at a specific digital position.
 * aPos = position to read the digit buffer for
 Default: n/a  
 Returns: a character code currently displayed at a given position  
-
+***
     inline unsigned int	getNumPositions() { return iNumDigits; };
