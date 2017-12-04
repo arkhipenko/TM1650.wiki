@@ -19,21 +19,22 @@ Clear clears the screen of TM1650 device.
 Default: n/a  
 
 ##  Display control methods
-	void	displayOn();
-	void	displayOff();
+***
+    void	displayOn();
+    void	displayOff();
 ### Usage:
 Turns the 7 segment display **on** and **off** respectively.
 ###  Parameters: 
 * None  
 Default: n/a  
-
+***
     void	displayState(bool aState);
 ### Usage:
 Turns the 7 segment display **on** and **off** depending on the value of _aState_ variable. On if TRUE, and off if FALSE. 
 ###  Parameters: 
 * aState - state of the 7 segment display  
 Default: n/a  
-
+***
     void	displayString(char *aString);
 ### Usage:
 Displays the contents of a character array _aString_ on the 7 segment display. Only the leading characters up to the max number of characters are displayed.  
@@ -42,7 +43,7 @@ Displays the contents of a character array _aString_ on the 7 segment display. O
 ###  Parameters: 
 * aString - A string variable containing desired text to be displayed.  
 Default: n/a  
-
+***
     int 	displayRunning(char *aString);
 ### Usage:
 Displays the initial contents of a character array _aString_ on the 7 segment display before initiating shifting of the text the the left. Only the leading characters up to the max number of characters are displayed initially.  
